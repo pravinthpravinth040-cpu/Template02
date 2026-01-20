@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.img{
+    z-index: -1;
+    position: absolute;
+}
+.nav-one{
+    justify-content: space-evenly;
+    display: flex;
+}
+.nav-one ul {
+  list-style-type: none;
+  margin: 0px;
+  padding: 0;
+  overflow: hidden;
+}
+.nav-one ul li {
+  float: left;
+}
+
+.nav-one ul li a {
+  display: block;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 24px 24px;
+  text-decoration: none;
+}
+.button-one{
+  width: 157px;
+  height: 50px;
+  margin-right: 132px;
+  float: right;
+  margin-top: -55px;
+  border: none;
+  border-top-right-radius: 20px;
+  background-color: orange;
+}
+.para{
+  width: 519px;
+  height: 240px;
+  top: 200px;
+  margin-left: 185px;
+  color: white;
+}
+p{
+  width: 428;
+  height: 112;
+  angle: 0 deg;
+  opacity: 0.6;
+  top: 462px;
+  left: 185px;
+}
